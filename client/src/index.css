@@ -2,6 +2,24 @@
 @tailwind components;
 @tailwind utilities;
 
+/* React Flow defaults are bright; align with dark UI */
+.react-flow__node-default {
+  background: rgb(15 23 42); /* slate-900 */
+  color: rgb(226 232 240); /* slate-200 */
+  border: 1px solid rgb(51 65 85); /* slate-700 */
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+.react-flow__node-default.selected {
+  outline: 2px solid rgb(148 163 184); /* slate-400 */
+  outline-offset: 2px;
+}
+
+.react-flow__node-default .react-flow__node-label {
+  color: inherit;
+}
+
 :root {
   color-scheme: dark;
 }
